@@ -55,10 +55,10 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::get('getPieCharts',[EstatisticaController::class,'pieChartMostrar']);
     Route::get('getBarCharts',[EstatisticaController::class,'barChartMostrar']);
 
-    Route::get('getRelatorioResumo/{idVaga}',[RelatorioController::class,'gerarRelatorioResumo']);
-
     Route::post('save',[UserController::class,'save']);
     Route::get('all',[UserController::class,'all']);
     Route::post('resetPassword/{User_id}',[UserController::class,'resetPassword']);
     Route::post('logout',[UserController::class,'logout']);
 });
+
+Route::get('getRelatorioResumo/{idVaga}',[RelatorioController::class,'gerarRelatorioResumo']);
